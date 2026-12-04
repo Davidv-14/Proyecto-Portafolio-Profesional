@@ -17,7 +17,7 @@ Además, permite visualizar currículums, conocer los trabajos realizados y enco
 
 El proyecto está organizado de la siguiente manera:
 
-- `inicio.html`: Página principal.
+- `index.html`: Página principal.
 - `equipo.html`: Presentación de los integrantes.
 - `servicios.html`: Sección de servicios o productos.
 - `proyectos.html`: Galería de proyectos.
