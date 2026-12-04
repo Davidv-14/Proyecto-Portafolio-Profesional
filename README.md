@@ -47,7 +47,7 @@ El proyecto está organizado de la siguiente manera:
 
 El proyecto se encuentra publicado mediante GitHub Pages y puede visitarse en el siguiente enlace:
 
-**Sitio web:** [Pegar aquí el enlace de GitHub Pages]
+**Sitio web:** [(https://davidv-14.github.io/Proyecto-Portafolio-Profesional/)](https://davidv-14.github.io/Proyecto-Portafolio-Profesional/)
 
 ## Integrantes
 
