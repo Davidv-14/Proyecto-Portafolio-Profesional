@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional del equipo de Adolfo, Bladimir y David.">
+  <title>Portafolio Profesional | Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">&lt;Portafolio Profesional&gt;</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <nav id="nav-menu" class="nav-menu">
+      <a href="index.html#inicio">Inicio</a>
+      <a href="equipo.html#equipo">Equipo</a>
+      <a href="servicios.html#servicios">Servicios o productos</a>
+      <a href="proyectos.html#proyectos">Proyectos</a>
+      <a href="curriculum.html#curriculum">Currículum</a>
+      <a href="contacto.html#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="section" id="contacto">
+      <div class="section-heading"><p class="eyebrow">HABLEMOS</p><h2>Contáctanos</h2>
+        <p>Completa el formulario para enviar un mensaje al equipo.</p></div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+        <label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" placeholder="nombre@correo.com" required>
+        <label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        <button class="button" type="submit">Validar mensaje →</button>
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="logo" href="index.html">&lt;Portafolio Profesional&gt;</a>
+    <p>Proyecto Académico Desarrollo de Aplicaciones Web</p>
+    <p>Adolfo de Gracia, Bladimir Bosquez, David Vargas</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
